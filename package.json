@@ -1,7 +1,7 @@
 {
-  "name": "bs03learn",
+  "name": "wigelearn",
   "version": "1.0.0",
-  "description": "A German-language exam preparation web app built for 2nd-year culinary apprentices (*Ausbildung als Köchin/Koch*) preparing for the **Lernfeld-Klausur** at **Berufsschule BS03 in Hamburg**.",
+  "description": "A German-language exam preparation web app for Wirtschaft und Gesellschaft (Berufsschule) covering the five pillars of German social insurance and Bürgergeld.",
   "main": "index.js",
   "scripts": {
     "pd": "node scripts/parse-data.js",
@@ -9,14 +9,14 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/edwardtanguay/bs03learn.git"
+    "url": "git+https://github.com/edwardtanguay/wigelearn.git"
   },
   "author": "",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/edwardtanguay/bs03learn/issues"
+    "url": "https://github.com/edwardtanguay/wigelearn/issues"
   },
-  "homepage": "https://github.com/edwardtanguay/bs03learn#readme",
+  "homepage": "https://github.com/edwardtanguay/wigelearn#readme",
   "devDependencies": {
     "mammoth": "^1.13.1",
     "node-html-parser": "^9.0.20",
